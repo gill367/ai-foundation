@@ -1,0 +1,31 @@
+# OS/editor files
+.DS_Store
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Jupyter and plotting caches
+.ipynb_checkpoints/
+.matplotlib-cache/
+
+# Large local datasets and model artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.h5
+*.pkl
+*.joblib
+*.tar.gz
+*.zip
+
+002-dataprocessing/contracts_data.csv
+002-dataprocessing/health_data_durham.csv
+003-localgpt/data/
